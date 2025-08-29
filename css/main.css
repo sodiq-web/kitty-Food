@@ -17,6 +17,7 @@ body {
 header {
     display: flex;
     justify-content:space-between;
+    align-items: center;
 }
 
 nav ul {
@@ -52,6 +53,19 @@ nav ul {
             }
         }
     }
+}
+
+.btns a {
+    background: transparent;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    color: #000;
+    border-radius: 8px;
+
+}
+
+.btns a:nth-child(2) {
+    border: 1px #FFA800 solid;
 }
 
 .open {
@@ -125,7 +139,9 @@ a.primary-cta {
         z-index: -2;
     }
 }
-
+@media (min-width:1200px) {
+    
+}
 @media (min-width: 798px) {
     .wrap {
         margin: 0 4em;
@@ -209,6 +225,13 @@ a.primary-cta {
 
 }
 
+@media (max-width: 768px) {
+    .btns {
+        display: none;
+    }
+}
+
+
 @media (min-width: 1200px) {
 
     .wrap {
@@ -230,5 +253,13 @@ a.primary-cta {
             max-width: 400px;
             left: 50%;
         }
+    }
+
+    header nav ul li:nth-child(6) {
+        display: none;
+    }
+
+    header nav ul li:nth-child(7) {
+        display: none;
     }
 }
